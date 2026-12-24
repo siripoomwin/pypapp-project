@@ -1,5 +1,4 @@
-const supabaseUrl = 'NEXT_PUBLIC_SUPABASE_URL=https://jeyvveczbqjuomrdpvgw.supabase.co
-'
+const supabaseUrl = 'https://jeyvveczbqjuomrdpvgw.supabase.co'
 const supabasePublishableKey = 'sb_publishable_yL3L-JBM0lRf3cqFoNfzzA_TA1gap3j่'
 
 const supabaseClient = window.supabase.createClient(
