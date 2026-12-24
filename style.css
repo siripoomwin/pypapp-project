@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 18px 6%;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #c62828;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+nav a:hover {
+  color: #c62828;
+}
+
+#home {
+  padding: 70px 6%;
+  background-color: #fff1f0;
+}
+
+#home h1 {
+  font-size: 40px;
+  margin: 0 0 12px;
+}
+
+#home p {
+  color: #555;
+  line-height: 1.6;
+}
+
+#home a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 22px;
+  background-color: #c62828;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+#rooms,
+#about {
+  padding: 32px 6%;
+}
+
+.room-card {
+  max-width: 340px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #0000000d;
+}
+
+.room-card h3 {
+  margin-top: 0;
+  color: #c62828;
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  padding: 16px;
+  background-color: #222;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #home {
+    padding: 40px 6%;
+  }
+
+  #home h1 {
+    font-size: 30px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+}
