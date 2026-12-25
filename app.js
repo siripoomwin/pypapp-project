@@ -11,6 +11,12 @@ console.log('เตรียม Supabase client แล้ว')
 
 
 const roomList = document.querySelector('#room-list')
+const buildingSelect = document.querySelector('#building')
+const typeSelect = document.querySelector('#room-type')
+const budgetSelect = document.querySelector('#budget')
+const searchButton = document.querySelector('#search-button')
+
+let allRooms = []
 
 async function loadRooms() {
   const { data, error } = await supabaseClient
@@ -25,14 +31,33 @@ async function loadRooms() {
     return
   }
 
+  allRooms = data
+  fillFilters()
+  renderRooms(allRooms)
+}
+
+function fillFilters() {
+  const buildings = [...new Set(allRooms.map(room => room.building).filter(Boolean))]
+  const types = [...new Set(allRooms.map(room => room.room_type).filter(Boolean))]
+
+  for (const building of buildings) {
+    buildingSelect.add(new Option(building, building))
+  }
+
+  for (const type of types) {
+    typeSelect.add(new Option(type, type))
+  }
+}
+
+function renderRooms(rooms) {
   roomList.replaceChildren()
 
-  if (data.length === 0) {
-    roomList.textContent = 'ยังไม่มีห้องพัก'
+  if (rooms.length === 0) {
+    roomList.textContent = 'ไม่พบห้องพักที่ตรงกับเงื่อนไข'
     return
   }
 
-  for (const room of data) {
+  for (const room of rooms) {
     const card = document.createElement('article')
     card.className = 'room-card'
 
@@ -58,5 +83,19 @@ async function loadRooms() {
     roomList.append(card)
   }
 }
+
+searchButton.addEventListener('click', () => {
+  const building = buildingSelect.value
+  const type = typeSelect.value
+  const budget = budgetSelect.value
+
+  const filteredRooms = allRooms.filter(room => {
+    return (!building || room.building === building)
+      && (!type || room.room_type === type)
+      && (!budget || Number(room.rent) <= Number(budget))
+  })
+
+  renderRooms(filteredRooms)
+})
 
 loadRooms()

@@ -21,11 +21,46 @@
   </header>
 
   <main>
-    <section id="home">
-      <h1>ค้นหาห้องพัก</h1>
-      <p>ดูห้องพักว่าง ราคา และสิ่งอำนวยความสะดวก</p>
-      <a href="#rooms">ดูห้องพัก</a>
-    </section>
+    <section id="home" class="hero">
+  <div class="hero-content">
+    <div class="hero-label">
+      ค้นหาที่พักกับ PYPApp
+    </div>
+
+    <h1>ห้องพักที่ใช่<br>ในแบบที่คุณต้องการ</h1>
+
+    <p>ดูห้องว่าง ราคา และสิ่งอำนวยความสะดวกได้ในที่เดียว</p>
+  </div>
+</section>
+
+<section class="search-bar">
+  <div class="search-field">
+    <label for="building">อาคาร</label>
+    <select id="building">
+      <option value="">ทุกอาคาร</option>
+    </select>
+  </div>
+
+  <div class="search-field">
+    <label for="room-type">ประเภทห้อง</label>
+    <select id="room-type">
+      <option value="">ทุกประเภท</option>
+    </select>
+  </div>
+
+  <div class="search-field">
+    <label for="budget">งบประมาณต่อเดือน</label>
+    <select id="budget">
+      <option value="">ไม่จำกัด</option>
+      <option value="3000">ไม่เกิน 3,000 บาท</option>
+      <option value="5000">ไม่เกิน 5,000 บาท</option>
+    </select>
+  </div>
+
+  <button type="button" id="search-button">
+    ค้นหา
+  </button>
+</section>
 
     <section id="rooms">
       <h2>ห้องพักแนะนำ</h2>

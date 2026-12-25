@@ -35,28 +35,101 @@ nav a:hover {
 }
 
 #home {
-  padding: 70px 6%;
-  background-color: #fff1f0;
+  margin: 30px 6% 0;
+  min-height: 352px;
+  padding: 40px 44px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  color: white;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      #123e42 0%,
+      #16474b 34%,
+      rgba(22, 65, 68, 0.9) 48%,
+      rgba(22, 65, 68, 0.12) 85%
+    ),
+    url("images/hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-label {
+  color: #bfe7dc;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.hero-label::before {
+  content: "●";
+  color: #81d4b6;
+  margin-right: 8px;
 }
 
 #home h1 {
-  font-size: 40px;
-  margin: 0 0 12px;
+  font-size: 46px;
+  line-height: 1.3;
+  margin: 15px 0 9px;
 }
 
 #home p {
-  color: #555;
-  line-height: 1.6;
+  font-size: 19px;
+  color: #d8ece8;
+  margin: 0;
 }
 
-#home a {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 12px 22px;
-  background-color: #c62828;
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: -27px 8% 0;
+  padding: 16px 20px;
+  background: white;
+  border: 1px solid #dbe5e2;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px #153d3820;
+}
+
+.search-field {
+  flex: 1;
+  padding: 0 16px;
+  border-right: 1px solid #e0e8e5;
+}
+
+.search-field label {
+  display: block;
+  font-size: 14px;
+  color: #617779;
+  margin-bottom: 5px;
+}
+
+.search-field select {
+  width: 100%;
+  border: none;
+  background: white;
+  color: #233e41;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#search-button {
+  padding: 15px 29px;
+  border: none;
+  border-radius: 10px;
+  background: #126a67;
   color: white;
-  text-decoration: none;
-  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#search-button:hover {
+  background: #0d504e;
 }
 
 #rooms,
@@ -64,25 +137,45 @@ nav a:hover {
   padding: 32px 6%;
 }
 
-.room-card {
-  max-width: 340px;
-  padding: 20px;
-  background-color: white;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px #0000000d;
+#room-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
-.room-card h3 {
-  margin-top: 0;
-  color: #c62828;
+.room-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #dce5e2;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #153d3815;
 }
 
 .room-card img {
+  display: block;
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: cover;
-  border-radius: 8px;
+}
+
+.room-card h3 {
+  margin: 16px 18px 8px;
+  color: #17383b;
+  font-size: 23px;
+}
+
+.room-card p {
+  margin: 8px 18px 16px;
+  color: #40595b;
+  line-height: 1.6;
+}
+
+.room-card p:first-of-type {
+  font-size: 24px;
+  font-weight: bold;
+  color: #126a67;
 }
 
 footer {
@@ -108,5 +201,50 @@ footer {
 
   nav {
     gap: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  #home {
+    min-height: 260px;
+    margin: 16px 4% 0;
+    padding: 24px;
+    background-image:
+      linear-gradient(90deg, #123e42e8, #16474b99),
+      url("images/hero.jpg");
+  }
+
+  #home h1 {
+    font-size: 32px;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+    margin: -12px 6% 0;
+  }
+
+  .search-field {
+    border-right: none;
+    padding: 8px;
+  }
+}
+@media (max-width: 1000px) {
+  #room-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  #room-list {
+    grid-template-columns: 1fr;
+  }
+
+  .room-card img {
+    height: 200px;
   }
 }
