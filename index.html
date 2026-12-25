@@ -1,91 +1,197 @@
+<!-- ประกาศว่าเว็บไซต์ใช้ HTML5 -->
 <!DOCTYPE html>
+
+<!-- เริ่มเอกสาร HTML และกำหนดภาษาไทย -->
 <html lang="th">
+
+<!-- เริ่มส่วนตั้งค่าข้อมูลของหน้าเว็บ -->
 <head>
+
+  <!-- กำหนดการเข้ารหัสเพื่อแสดงภาษาไทย -->
   <meta charset="UTF-8">
+
+  <!-- ปรับหน้าเว็บให้เหมาะกับหน้าจอมือถือ -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ชื่อเว็บไซต์บนแท็บเบราว์เซอร์ -->
   <title>PYPApp | ระบบจัดการหอพัก</title>
 
+  <!-- เชื่อมไฟล์ CSS สำหรับตกแต่งเว็บไซต์ -->
   <link rel="stylesheet" href="style.css">
+
 </head>
+
+<!-- เริ่มส่วนเนื้อหาที่ผู้ใช้มองเห็น -->
 <body>
 
+  <!-- ส่วนหัวเว็บไซต์ -->
   <header>
+
+    <!-- ชื่อแบรนด์ ใช้ CSS คลาส logo ตกแต่ง -->
     <div class="logo">PYPApp</div>
 
+    <!-- กลุ่มเมนูนำทาง -->
     <nav>
+
+      <!-- ลิงก์ไปยังหน้าแรก -->
       <a href="#home">หน้าแรก</a>
+
+      <!-- ลิงก์ไปยังรายการห้องพัก -->
       <a href="#rooms">ห้องพัก</a>
+
+      <!-- ลิงก์ไปยังส่วนเกี่ยวกับเรา -->
       <a href="#about">เกี่ยวกับเรา</a>
-      
+
     </nav>
+
   </header>
 
+  <!-- เริ่มเนื้อหาหลักของเว็บไซต์ -->
   <main>
+
+    <!-- ส่วนแบนเนอร์หน้าแรก -->
     <section id="home" class="hero">
-  <div class="hero-content">
-    <div class="hero-label">
-      ค้นหาที่พักกับ PYPApp
-    </div>
 
-    <h1>ห้องพักที่ใช่<br>ในแบบที่คุณต้องการ</h1>
+      <!-- กล่องครอบข้อความบนแบนเนอร์ -->
+      <div class="hero-content">
 
-    <p>ดูห้องว่าง ราคา และสิ่งอำนวยความสะดวกได้ในที่เดียว</p>
-  </div>
-</section>
+        <!-- ข้อความกำกับเหนือหัวเรื่อง -->
+        <div class="hero-label">
+          ค้นหาที่พักกับ PYPApp
+        </div>
 
-<section class="search-bar">
-  <div class="search-field">
-    <label for="building">อาคาร</label>
-    <select id="building">
-      <option value="">ทุกอาคาร</option>
-    </select>
-  </div>
+        <!-- หัวเรื่องหลัก  -->
+        <h1>ค้นหาห้องพักที่ใช่</h1>
 
-  <div class="search-field">
-    <label for="room-type">ประเภทห้อง</label>
-    <select id="room-type">
-      <option value="">ทุกประเภท</option>
-    </select>
-  </div>
+        <!-- คำอธิบายใต้หัวเรื่อง -->
+        <p>ดูห้องว่าง ราคา และสิ่งอำนวยความสะดวกได้ในที่เดียว</p>
 
-  <div class="search-field">
-    <label for="budget">งบประมาณต่อเดือน</label>
-    <select id="budget">
-      <option value="">ไม่จำกัด</option>
-      <option value="3000">ไม่เกิน 3,000 บาท</option>
-      <option value="5000">ไม่เกิน 5,000 บาท</option>
-    </select>
-  </div>
+      </div>
 
-  <button type="button" id="search-button">
-    ค้นหา
-  </button>
-</section>
+    </section>
 
+    <!-- แถบค้นหาและตัวกรองห้องพัก -->
+    <section class="search-bar">
+
+      <!-- ตัวกรองชั้นห้องพัก -->
+<div class="search-field">
+  <label for="floor">ชั้น</label>
+
+  <select id="floor">
+    <option value="">ทุกชั้น</option>
+    <option value="1">ชั้น 1</option>
+    <option value="2">ชั้น 2</option>
+    <option value="3">ชั้น 3</option>
+    <option value="4">ชั้น 4</option>
+    <option value="5">ชั้น 5</option>
+    <option value="6">ชั้น 6</option>
+  </select>
+</div>
+
+      <!-- กล่องตัวกรองประเภทห้อง -->
+      <div class="search-field">
+
+        <!-- ป้ายชื่อช่องประเภทห้อง -->
+        <label for="room-type">ประเภทห้อง</label>
+
+        <!-- ช่องเลือกประเภทห้อง -->
+        <select id="room-type">
+
+          <!-- ค่าเริ่มต้น หมายถึงทุกประเภท -->
+          <option value="">ทุกประเภท</option>
+
+        </select>
+
+      </div>
+
+      <!-- กล่องตัวกรองงบประมาณ -->
+      <div class="search-field">
+
+        <!-- ป้ายชื่องบประมาณต่อเดือน -->
+        <label for="budget">งบประมาณต่อเดือน</label>
+
+        <!-- ช่องเลือกงบประมาณ -->
+        <select id="budget">
+
+          <!-- ไม่จำกัดค่าเช่า -->
+          <option value="">ไม่จำกัด</option>
+
+          <!-- ส่งค่า 3000 ให้ JavaScript ใช้กรองราคา -->
+          <option value="3000">ไม่เกิน 3,000 บาท</option>
+
+          <!-- ส่งค่า 5000 ให้ JavaScript ใช้กรองราคา -->
+          <option value="5000">ไม่เกิน 5,000 บาท</option>
+
+        </select>
+
+      </div>
+
+      <!-- ปุ่มค้นหา JavaScript จะตรวจจับการคลิก -->
+      <button type="button" id="search-button">
+        ค้นหา
+      </button>
+
+    </section>
+
+    <!-- ส่วนแสดงรายการห้องพัก -->
     <section id="rooms">
+
+      <!-- หัวข้อรายการห้องพัก -->
       <h2>ห้องพักแนะนำ</h2>
+
+      <!-- JavaScript จะนำการ์ดห้องพักมาใส่ในกล่องนี้ -->
       <div id="room-list">กำลังโหลดห้องพัก...</div>
+
     </section>
-<dialog id="room-detail-dialog">
-  <button type="button" id="detail-close">ปิด ×</button>
 
-  <img id="detail-image" alt="รูปห้องพัก">
+    <!-- หน้าต่างรายละเอียดห้องพัก -->
+    <dialog id="room-detail-dialog">
 
-  <h2 id="detail-title"></h2>
-  <p id="detail-price"></p>
-  <p id="detail-info"></p>
-</dialog>
+      <!-- ปุ่มปิดหน้าต่างรายละเอียด -->
+      <button type="button" id="detail-close">
+        ปิด ×
+      </button>
+
+      <!-- ตำแหน่งแสดงรูปห้องพัก -->
+      <img id="detail-image" alt="รูปห้องพัก">
+
+      <!-- JavaScript จะใส่ชื่อห้องตรงนี้ -->
+      <h2 id="detail-title"></h2>
+
+      <!-- JavaScript จะใส่ราคาห้องตรงนี้ -->
+      <p id="detail-price"></p>
+
+      <!-- JavaScript จะใส่อาคาร ชั้น และสิ่งอำนวยความสะดวก -->
+      <p id="detail-info"></p>
+
+    </dialog>
+
+    <!-- ส่วนเกี่ยวกับระบบ -->
     <section id="about">
+
+      <!-- หัวข้อเกี่ยวกับเรา -->
       <h2>เกี่ยวกับเรา</h2>
+
+      <!-- คำอธิบายระบบ PYPApp -->
       <p>PYPApp ระบบจัดการหอพักออนไลน์</p>
+
     </section>
+
   </main>
 
+  <!-- ส่วนท้ายเว็บไซต์ -->
   <footer>
+
+    <!-- ข้อความที่แสดงด้านล่างเว็บไซต์ -->
     <p>© PYPApp ระบบจัดการหอพัก</p>
+
   </footer>
-  ////////////////////เชื่อม Supabase เข้ากับเว็บด้วย JavaScript////////////////////
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="app.js"></script>
+
+  <!-- โหลดไลบรารี Supabase สำหรับเชื่อมฐานข้อมูล -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- โหลด JavaScript ของโปรเจกต์ PYPApp -->
+  <script src="app.js"></script>
+
 </body>
 </html>

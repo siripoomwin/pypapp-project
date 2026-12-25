@@ -1,221 +1,715 @@
+/* กำหนดรูปแบบพื้นฐานของเนื้อหาทั้งหน้า */
 body {
+  /* กำหนดระยะห่างด้านนอก */
   margin: 0;
+  /* กำหนดแบบอักษร */
   font-family: Arial, sans-serif;
+  /* กำหนดสีพื้นหลัง */
   background-color: #f7f7f7;
+  /* กำหนดสีข้อความ */
   color: #222;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบส่วนหัวเว็บไซต์ */
 header {
+  /* จัดลูกของกล่องด้วยระบบ Flexbox */
   display: flex;
+  /* กระจายลูกไปตามแนวหลักโดยเว้นช่องระหว่าง */
   justify-content: space-between;
+  /* จัดลูกให้อยู่กึ่งกลางตามแกนขวาง */
   align-items: center;
+  /* กำหนดสีพื้นหลัง */
   background-color: white;
+  /* กำหนดระยะห่างด้านใน */
   padding: 18px 6%;
+  /* กำหนดเส้นขอบด้านล่าง */
   border-bottom: 1px solid #ddd;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบชื่อ PYPApp */
 .logo {
+  /* กำหนดขนาดตัวอักษร */
   font-size: 28px;
+  /* กำหนดความหนาตัวอักษร */
   font-weight: bold;
+  /* กำหนดสีข้อความ */
   color: #c62828;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบกลุ่มเมนูนำทาง */
 nav {
+  /* จัดลูกของกล่องด้วยระบบ Flexbox */
   display: flex;
+  /* กำหนดช่องว่างระหว่างองค์ประกอบ */
   gap: 24px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบลิงก์ในเมนู */
 nav a {
+  /* เอาเส้นตกแต่งลิงก์ออก */
   text-decoration: none;
+  /* กำหนดสีข้อความ */
   color: #333;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบลิงก์เมื่อชี้เมาส์ */
 nav a:hover {
+  /* กำหนดสีข้อความ */
   color: #c62828;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบแบนเนอร์หน้าแรก */
 #home {
+  /* กำหนดระยะห่างด้านนอก */
   margin: 30px 6% 0;
+  /* กำหนดความสูงขั้นต่ำ */
   min-height: 352px;
+  /* กำหนดระยะห่างด้านใน */
   padding: 40px 44px;
+  /* กำหนดความโค้งของมุม */
   border-radius: 22px;
+  /* จัดลูกของกล่องด้วยระบบ Flexbox */
   display: flex;
+  /* จัดลูกให้อยู่กึ่งกลางตามแกนขวาง */
   align-items: center;
+  /* กำหนดสีข้อความ */
   color: white;
 
+  /* เริ่มกำหนดภาพพื้นหลังและสีไล่ระดับ */
   background-image:
+    /* เริ่มสร้างสีไล่ระดับ */
     linear-gradient(
+      /* กำหนดทิศทาง สี หรือตำแหน่งของสีในพื้นหลังไล่ระดับ */
       90deg,
+      /* กำหนดทิศทาง สี หรือตำแหน่งของสีในพื้นหลังไล่ระดับ */
       #123e42 0%,
+      /* กำหนดทิศทาง สี หรือตำแหน่งของสีในพื้นหลังไล่ระดับ */
       #16474b 34%,
+      /* กำหนดทิศทาง สี หรือตำแหน่งของสีในพื้นหลังไล่ระดับ */
       rgba(22, 65, 68, 0.9) 48%,
+      /* กำหนดทิศทาง สี หรือตำแหน่งของสีในพื้นหลังไล่ระดับ */
       rgba(22, 65, 68, 0.12) 85%
+    /* จบส่วนสีไล่ระดับก่อนระบุภาพ */
     ),
+    /* ระบุพาธรูปพื้นหลังจากโฟลเดอร์ images */
     url("images/hero.jpg");
 
+  /* ขยายภาพพื้นหลังให้เต็มพื้นที่โดยรักษาสัดส่วน */
   background-size: cover;
+  /* จัดภาพพื้นหลังให้อยู่กึ่งกลาง */
   background-position: center;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* กำหนดรูปแบบข้อความกำกับบนแบนเนอร์ */
 .hero-label {
+  /* กำหนดสีข้อความ */
   color: #bfe7dc;
+  /* กำหนดขนาดตัวอักษร */
   font-size: 15px;
+  /* กำหนดความหนาตัวอักษร */
   font-weight: bold;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
 }
 
+/* สร้างจุดตกแต่งก่อนข้อความกำกับ */
 .hero-label::before {
+  /* กำหนดเนื้อหาที่สร้างด้วย pseudo-element */
   content: "●";
+  /* กำหนดสีข้อความ */
   color: #81d4b6;
+  /* เพิ่มระยะห่างด้านขวา */
   margin-right: 8px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบหัวเรื่องบนแบนเนอร์ */
+#home h1 {
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 46px;
+  /* กำหนดระยะบรรทัด */
+  line-height: 1.3;
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 15px 0 9px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบคำอธิบายบนแบนเนอร์ */
+#home p {
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 19px;
+  /* กำหนดสีข้อความ */
+  color: #d8ece8;
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 0;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบแถบค้นหา */
+.search-bar {
+  /* ให้กล่องเป็นจุดอ้างอิงตำแหน่งของลูกได้ */
+  position: relative;
+  /* จัดลูกของกล่องด้วยระบบ Flexbox */
+  display: flex;
+  /* จัดลูกให้อยู่กึ่งกลางตามแกนขวาง */
+  align-items: center;
+  /* กำหนดช่องว่างระหว่างองค์ประกอบ */
+  gap: 16px;
+  /* กำหนดระยะห่างด้านนอก */
+  margin: -27px 8% 0;
+  /* กำหนดระยะห่างด้านใน */
+  padding: 16px 20px;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดเส้นขอบ */
+  border: 1px solid #dbe5e2;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 15px;
+  /* เพิ่มเงารอบกล่อง */
+  box-shadow: 0 8px 25px #153d3820;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบกล่องตัวกรองแต่ละช่อง */
+.search-field {
+  /* กำหนดสัดส่วนการขยายของช่องในแถว flex */
+  flex: 1;
+  /* กำหนดระยะห่างด้านใน */
+  padding: 0 16px;
+  /* กำหนดเส้นขอบด้านขวา */
+  border-right: 1px solid #e0e8e5;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบป้ายกำกับตัวกรอง */
+.search-field label {
+  /* แสดงองค์ประกอบแบบบล็อก */
+  display: block;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 14px;
+  /* กำหนดสีข้อความ */
+  color: #617779;
+  /* เพิ่มระยะห่างด้านล่าง */
+  margin-bottom: 5px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบช่องเลือกตัวกรอง */
+.search-field select {
+  /* กำหนดความกว้าง */
+  width: 100%;
+  /* เอาเส้นขอบเริ่มต้นออก */
+  border: none;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดสีข้อความ */
+  color: #233e41;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 17px;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+  /* เปลี่ยนตัวชี้เป็นรูปมือเมื่อชี้ */
+  cursor: pointer;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบปุ่มค้นหา */
+#search-button {
+  /* กำหนดระยะห่างด้านใน */
+  padding: 15px 29px;
+  /* เอาเส้นขอบเริ่มต้นออก */
+  border: none;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 10px;
+  /* กำหนดพื้นหลัง */
+  background: #126a67;
+  /* กำหนดสีข้อความ */
+  color: white;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 17px;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+  /* เปลี่ยนตัวชี้เป็นรูปมือเมื่อชี้ */
+  cursor: pointer;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดสีปุ่มค้นหาเมื่อชี้เมาส์ */
+#search-button:hover {
+  /* กำหนดพื้นหลัง */
+  background: #0d504e;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* เริ่มรวมส่วนห้องพักกับส่วนเกี่ยวกับเราให้ใช้กฎเดียวกัน */
+#rooms,
+/* ใช้กฎชุดเดียวกับส่วนห้องพัก */
+#about {
+  /* กำหนดระยะห่างด้านใน */
+  padding: 32px 6%;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดการเรียงการ์ดห้องพัก */
+#room-list {
+  /* จัดรายการเป็นตารางกริด */
+  display: grid;
+  /* แบ่งเป็นสามคอลัมน์ขนาดเท่ากันและอนุญาตให้หดได้ */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* กำหนดช่องว่างระหว่างองค์ประกอบ */
+  gap: 22px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดกรอบและพื้นหลังการ์ดห้อง */
+.room-card {
+  /* ให้กล่องเป็นจุดอ้างอิงตำแหน่งของลูกได้ */
+  position: relative;
+  /* อนุญาตให้การ์ดหดได้แม้เนื้อหากว้าง */
+  min-width: 0;
+  /* ซ่อนเนื้อหาที่ล้นขอบการ์ด */
+  overflow: hidden;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดเส้นขอบ */
+  border: 1px solid #dce5e2;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 16px;
+  /* เพิ่มเงารอบกล่อง */
+  box-shadow: 0 4px 12px #153d3815;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปภาพภายในการ์ด */
+.room-card img {
+  /* แสดงองค์ประกอบแบบบล็อก */
+  display: block;
+  /* กำหนดความกว้าง */
+  width: 100%;
+  /* กำหนดความสูง */
+  height: 220px;
+  /* ครอบพื้นที่ด้วยรูปโดยรักษาสัดส่วนและอาจตัดขอบรูป */
+  object-fit: cover;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบชื่อห้องบนการ์ด */
+.room-card h3 {
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 16px 18px 8px;
+  /* กำหนดสีข้อความ */
+  color: #17383b;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 23px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบย่อหน้าบนการ์ด */
+.room-card p {
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 8px 18px 16px;
+  /* กำหนดสีข้อความ */
+  color: #40595b;
+  /* กำหนดระยะบรรทัด */
+  line-height: 1.6;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* เลือกย่อหน้าแรกของการ์ด ซึ่งเป็นราคา */
+.room-card p:first-of-type {
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 24px;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+  /* กำหนดสีข้อความ */
+  color: #126a67;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบส่วนท้ายเว็บไซต์ */
+footer {
+  /* กำหนดระยะห่างด้านใน */
+  padding: 16px;
+  /* กำหนดสีพื้นหลัง */
+  background-color: #222;
+  /* กำหนดสีข้อความ */
+  color: white;
+  /* กำหนดการจัดแนวข้อความ */
+  text-align: center;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* เริ่มกฎสำหรับหน้าจอที่ตรงกับเงื่อนไขความกว้างนี้ */
+@media (max-width: 600px) {
+  /* กำหนดรูปแบบส่วนหัวเว็บไซต์ */
+  header {
+    /* เรียงลูกจากบนลงล่าง */
+    flex-direction: column;
+    /* กำหนดช่องว่างระหว่างองค์ประกอบ */
+    gap: 12px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบแบนเนอร์หน้าแรก */
+  #home {
+    /* กำหนดระยะห่างด้านใน */
+    padding: 40px 6%;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบหัวเรื่องบนแบนเนอร์ */
+  #home h1 {
+    /* กำหนดขนาดตัวอักษร */
+    font-size: 30px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบกลุ่มเมนูนำทาง */
+  nav {
+    /* กำหนดช่องว่างระหว่างองค์ประกอบ */
+    gap: 14px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* เริ่มกฎสำหรับหน้าจอที่ตรงกับเงื่อนไขความกว้างนี้ */
+@media (max-width: 768px) {
+  /* กำหนดรูปแบบแบนเนอร์หน้าแรก */
+  #home {
+    /* กำหนดความสูงขั้นต่ำ */
+    min-height: 260px;
+    /* กำหนดระยะห่างด้านนอก */
+    margin: 16px 4% 0;
+    /* กำหนดระยะห่างด้านใน */
+    padding: 24px;
+    /* เริ่มกำหนดภาพพื้นหลังและสีไล่ระดับ */
+    background-image:
+      /* เริ่มสร้างสีไล่ระดับ */
+      linear-gradient(90deg, #123e42e8, #16474b99),
+      /* ระบุพาธรูปพื้นหลังจากโฟลเดอร์ images */
+      url("images/hero.jpg");
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบหัวเรื่องบนแบนเนอร์ */
+  #home h1 {
+    /* กำหนดขนาดตัวอักษร */
+    font-size: 32px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบคำอธิบายบนแบนเนอร์ */
+  #home p {
+    /* กำหนดขนาดตัวอักษร */
+    font-size: 16px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบแถบค้นหา */
+  .search-bar {
+    /* เรียงลูกจากบนลงล่าง */
+    flex-direction: column;
+    /* ยืดลูกตามแกนขวาง */
+    align-items: stretch;
+    /* กำหนดระยะห่างด้านนอก */
+    margin: -12px 6% 0;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปแบบกล่องตัวกรองแต่ละช่อง */
+  .search-field {
+    /* กำหนดเส้นขอบด้านขวา */
+    border-right: none;
+    /* กำหนดระยะห่างด้านใน */
+    padding: 8px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+/* เริ่มกฎสำหรับหน้าจอที่ตรงกับเงื่อนไขความกว้างนี้ */
+@media (max-width: 1000px) {
+  /* กำหนดการเรียงการ์ดห้องพัก */
+  #room-list {
+    /* แบ่งเป็นสองคอลัมน์ขนาดเท่ากัน */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* เริ่มกฎสำหรับหน้าจอที่ตรงกับเงื่อนไขความกว้างนี้ */
+@media (max-width: 600px) {
+  /* กำหนดการเรียงการ์ดห้องพัก */
+  #room-list {
+    /* ให้การ์ดเรียงคอลัมน์เดียว */
+    grid-template-columns: 1fr;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+
+  /* กำหนดรูปภาพภายในการ์ด */
+  .room-card img {
+    /* กำหนดความสูง */
+    height: 200px;
+  /* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+  }
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+/* ปุ่มดูรายละเอียด */
+/* กำหนดรูปแบบปุ่มดูรายละเอียด */
+.detail-button {
+  /* แสดงองค์ประกอบแบบบล็อก */
+  display: block;
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 8px 18px 18px;
+  /* กำหนดระยะห่างด้านใน */
+  padding: 10px 16px;
+  /* กำหนดเส้นขอบ */
+  border: 1px solid #126a67;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 8px;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดสีข้อความ */
+  color: #126a67;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 16px;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+  /* เปลี่ยนตัวชี้เป็นรูปมือเมื่อชี้ */
+  cursor: pointer;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบปุ่มดูรายละเอียดเมื่อชี้เมาส์ */
+.detail-button:hover {
+  /* กำหนดพื้นหลัง */
+  background: #126a67;
+  /* กำหนดสีข้อความ */
+  color: white;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* หน้าต่างรายละเอียด */
+/* กำหนดรูปแบบหน้าต่างรายละเอียด */
+#room-detail-dialog {
+  /* วางหน้าต่างอ้างอิงกับพื้นที่หน้าจอ */
+  position: fixed;
+  /* กำหนดระยะตำแหน่งจากขอบทั้งสี่ */
+  inset: 0;
+  /* กำหนดระยะห่างด้านนอก */
+  margin: auto;
+  /* กำหนดความกว้าง */
+  width: min(560px, 90vw);
+  /* จำกัดความสูงสูงสุด */
+  max-height: 90vh;
+  /* กำหนดให้ขนาดรวม padding และ border */
+  box-sizing: border-box;
+  /* กำหนดระยะห่างด้านใน */
+  padding: 20px;
+  /* ให้เลื่อนดูได้เมื่อเนื้อหาล้น */
+  overflow: auto;
+  /* เอาเส้นขอบเริ่มต้นออก */
+  border: none;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 20px;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดสีข้อความ */
+  color: #17383b;
+  /* เพิ่มเงารอบกล่อง */
+  box-shadow: 0 12px 40px #00000030;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดพื้นหลังที่คลุมหน้าเว็บขณะเปิดหน้าต่าง */
+#room-detail-dialog::backdrop {
+  /* กำหนดพื้นหลัง */
+  background: #102b30aa;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปในหน้าต่างรายละเอียด */
+#detail-image {
+  /* แสดงองค์ประกอบแบบบล็อก */
+  display: block;
+  /* กำหนดความกว้าง */
+  width: 100%;
+  /* กำหนดความสูง */
+  height: 240px;
+  /* ครอบพื้นที่ด้วยรูปโดยรักษาสัดส่วนและอาจตัดขอบรูป */
+  object-fit: cover;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 12px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบปุ่มปิดหน้าต่าง */
+#detail-close {
+  /* วางตำแหน่งอ้างอิงกับบรรพบุรุษที่กำหนดตำแหน่ง */
+  position: absolute;
+  /* กำหนดระยะจากขอบบน */
+  top: 30px;
+  /* กำหนดระยะจากขอบขวา */
+  right: 30px;
+  /* กำหนดระยะห่างด้านใน */
+  padding: 8px 14px;
+  /* เอาเส้นขอบเริ่มต้นออก */
+  border: none;
+  /* กำหนดความโค้งของมุม */
+  border-radius: 8px;
+  /* กำหนดพื้นหลัง */
+  background: white;
+  /* กำหนดสีข้อความ */
+  color: #17383b;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+  /* เปลี่ยนตัวชี้เป็นรูปมือเมื่อชี้ */
+  cursor: pointer;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบชื่อห้องในหน้าต่าง */
+#detail-title {
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 18px 0 8px;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 26px;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบราคาในหน้าต่าง */
+#detail-price {
+  /* กำหนดระยะห่างด้านนอก */
+  margin: 8px 0;
+  /* กำหนดสีข้อความ */
+  color: #126a67;
+  /* กำหนดขนาดตัวอักษร */
+  font-size: 23px;
+  /* กำหนดความหนาตัวอักษร */
+  font-weight: bold;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* กำหนดรูปแบบข้อความรายละเอียดในหน้าต่าง */
+#detail-info {
+  /* กำหนดสีข้อความ */
+  color: #40595b;
+  /* กำหนดระยะบรรทัด */
+  line-height: 1.7;
+/* จบชุดกฎ CSS หรือเงื่อนไขสื่อนี้ */
+}
+
+/* พื้นหลังแบนเนอร์แบบสีไล่ระดับ */
+#home {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-image: linear-gradient(
+    115deg,
+    #123e42 5%,
+    #155d5a 58%,
+    #369b81 100%
+  );
+}
+
+/* เส้นโค้งตกแต่งด้านขวา */
+#home::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: -120% -12% -180% 41%;
+  border-radius: 50%;
+  transform: rotate(-23deg);
+  background: repeating-radial-gradient(
+    ellipse at 60% 50%,
+    transparent 0 15px,
+    #a4e6c848 16px 17px,
+    transparent 18px 28px
+  );
+  mask-image: linear-gradient(90deg, transparent, #000 27%);
+  pointer-events: none;
+}
+
+/* ให้ข้อความอยู่เหนือเส้นตกแต่ง */
+#home .hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ลดความเข้มเส้นบนมือถือ */
+@media (max-width: 768px) {
+  #home::after {
+    left: 50%;
+    opacity: 0.45;
+  }
+}
+
+
+/* แบนเนอร์หน้าแรก */
+#home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 260px;
+  padding: 32px 24px 54px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(115deg, #173e37, #286052);
+}
+
+/* ซ่อนลายวงกลมเดิม */
+#home::after {
+  content: none;
+}
+
+#home .hero-content {
+  max-width: 100%;
+}
+
+#home .hero-label {
+  color: #b9dfcc;
 }
 
 #home h1 {
-  font-size: 46px;
-  line-height: 1.3;
-  margin: 15px 0 9px;
+  margin: 12px 0 8px;
+  font-size: clamp(32px, 3.5vw, 48px);
+  line-height: 1.25;
+  color: white;
 }
 
 #home p {
-  font-size: 19px;
-  color: #d8ece8;
   margin: 0;
+  font-size: 18px;
+  color: #deeee5;
 }
 
+/* จัดแถบค้นหาให้อยู่กลางหน้า */
 .search-bar {
   position: relative;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin: -27px 8% 0;
-  padding: 16px 20px;
-  background: white;
-  border: 1px solid #dbe5e2;
-  border-radius: 15px;
-  box-shadow: 0 8px 25px #153d3820;
+  z-index: 2;
+  box-sizing: border-box;
+  width: 84%;
+  max-width: 1050px;
+  margin: -26px auto 0;
 }
 
-.search-field {
-  flex: 1;
-  padding: 0 16px;
-  border-right: 1px solid #e0e8e5;
-}
-
-.search-field label {
-  display: block;
-  font-size: 14px;
-  color: #617779;
-  margin-bottom: 5px;
-}
-
-.search-field select {
-  width: 100%;
-  border: none;
-  background: white;
-  color: #233e41;
-  font-size: 17px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#search-button {
-  padding: 15px 29px;
-  border: none;
-  border-radius: 10px;
-  background: #126a67;
-  color: white;
-  font-size: 17px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#search-button:hover {
-  background: #0d504e;
-}
-
-#rooms,
-#about {
-  padding: 32px 6%;
-}
-
-#room-list {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.room-card {
-  position: relative;
-  min-width: 0;
-  overflow: hidden;
-  background: white;
-  border: 1px solid #dce5e2;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px #153d3815;
-}
-
-.room-card img {
-  display: block;
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-}
-
-.room-card h3 {
-  margin: 16px 18px 8px;
-  color: #17383b;
-  font-size: 23px;
-}
-
-.room-card p {
-  margin: 8px 18px 16px;
-  color: #40595b;
-  line-height: 1.6;
-}
-
-.room-card p:first-of-type {
-  font-size: 24px;
-  font-weight: bold;
-  color: #126a67;
-}
-
-footer {
-  padding: 16px;
-  background-color: #222;
-  color: white;
-  text-align: center;
-}
-
-@media (max-width: 600px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  #home {
-    padding: 40px 6%;
-  }
-
-  #home h1 {
-    font-size: 30px;
-  }
-
-  nav {
-    gap: 14px;
-  }
+.logo,
+nav a:hover {
+  color: #226b58;
 }
 
 @media (max-width: 768px) {
   #home {
-    min-height: 260px;
-    margin: 16px 4% 0;
-    padding: 24px;
-    background-image:
-      linear-gradient(90deg, #123e42e8, #16474b99),
-      url("images/hero.jpg");
-  }
-
-  #home h1 {
-    font-size: 32px;
+    min-height: 220px;
+    padding: 28px 18px 42px;
   }
 
   #home p {
@@ -223,105 +717,7 @@ footer {
   }
 
   .search-bar {
-    flex-direction: column;
-    align-items: stretch;
-    margin: -12px 6% 0;
+    width: 88%;
+    margin: -16px auto 0;
   }
-
-  .search-field {
-    border-right: none;
-    padding: 8px;
-  }
-}
-@media (max-width: 1000px) {
-  #room-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  #room-list {
-    grid-template-columns: 1fr;
-  }
-
-  .room-card img {
-    height: 200px;
-  }
-}
-/* ปุ่มดูรายละเอียด */
-.detail-button {
-  display: block;
-  margin: 8px 18px 18px;
-  padding: 10px 16px;
-  border: 1px solid #126a67;
-  border-radius: 8px;
-  background: white;
-  color: #126a67;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.detail-button:hover {
-  background: #126a67;
-  color: white;
-}
-
-/* หน้าต่างรายละเอียด */
-#room-detail-dialog {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  width: min(560px, 90vw);
-  max-height: 90vh;
-  box-sizing: border-box;
-  padding: 20px;
-  overflow: auto;
-  border: none;
-  border-radius: 20px;
-  background: white;
-  color: #17383b;
-  box-shadow: 0 12px 40px #00000030;
-}
-
-#room-detail-dialog::backdrop {
-  background: #102b30aa;
-}
-
-#detail-image {
-  display: block;
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  border-radius: 12px;
-}
-
-#detail-close {
-  position: absolute;
-  top: 30px;
-  right: 30px;
-  padding: 8px 14px;
-  border: none;
-  border-radius: 8px;
-  background: white;
-  color: #17383b;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#detail-title {
-  margin: 18px 0 8px;
-  font-size: 26px;
-}
-
-#detail-price {
-  margin: 8px 0;
-  color: #126a67;
-  font-size: 23px;
-  font-weight: bold;
-}
-
-#detail-info {
-  color: #40595b;
-  line-height: 1.7;
 }
