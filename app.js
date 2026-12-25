@@ -77,9 +77,18 @@ function renderRooms(rooms) {
       room.building,
       room.room_type,
       ...(room.amenities || [])
-    ].filter(Boolean).join(', ')
+    ].filter(Boolean).join(', ')  
 
-    card.append(image, title, price, details)
+    const detailButton = document.createElement('button')
+    detailButton.type = 'button'
+    detailButton.className = 'detail-button'
+    detailButton.textContent = 'ดูรายละเอียด →'
+
+    card.addEventListener('click', () => {
+      openRoomDetails(room)
+})
+
+    card.append(image, title, price, details, detailButton)
     roomList.append(card)
   }
 }
@@ -97,5 +106,29 @@ searchButton.addEventListener('click', () => {
 
   renderRooms(filteredRooms)
 })
+const detailDialog = document.querySelector('#room-detail-dialog')
+const detailClose = document.querySelector('#detail-close')
 
+function openRoomDetails(room) {
+  document.querySelector('#detail-image').src =
+    room.image_url || 'images/room.jpg'
+
+  document.querySelector('#detail-title').textContent = room.title
+
+  document.querySelector('#detail-price').textContent =
+    `ราคา ${Number(room.rent).toLocaleString('th-TH')} บาท / เดือน`
+
+  document.querySelector('#detail-info').textContent = [
+    room.building,
+    room.floor != null ? `ชั้น ${room.floor}` : '',
+    room.room_type,
+    ...(room.amenities || [])
+  ].filter(Boolean).join(' · ')
+
+  detailDialog.showModal()
+}
+
+detailClose.addEventListener('click', () => {
+  detailDialog.close()
+})
 loadRooms()

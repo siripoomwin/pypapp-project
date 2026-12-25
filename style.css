@@ -248,3 +248,80 @@ footer {
     height: 200px;
   }
 }
+/* ปุ่มดูรายละเอียด */
+.detail-button {
+  display: block;
+  margin: 8px 18px 18px;
+  padding: 10px 16px;
+  border: 1px solid #126a67;
+  border-radius: 8px;
+  background: white;
+  color: #126a67;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.detail-button:hover {
+  background: #126a67;
+  color: white;
+}
+
+/* หน้าต่างรายละเอียด */
+#room-detail-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(560px, 90vw);
+  max-height: 90vh;
+  box-sizing: border-box;
+  padding: 20px;
+  overflow: auto;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #17383b;
+  box-shadow: 0 12px 40px #00000030;
+}
+
+#room-detail-dialog::backdrop {
+  background: #102b30aa;
+}
+
+#detail-image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#detail-close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #17383b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#detail-title {
+  margin: 18px 0 8px;
+  font-size: 26px;
+}
+
+#detail-price {
+  margin: 8px 0;
+  color: #126a67;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+#detail-info {
+  color: #40595b;
+  line-height: 1.7;
+}
